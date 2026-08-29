@@ -11,6 +11,10 @@ A workout + nutrition tracker that runs entirely on your device. No accounts, no
 - **Progress** — charts for bodyweight trend, calories vs goal, weekly training volume, and estimated 1-rep-max per lift (Epley).
 - **Settings** — lb/kg toggle (data converts automatically), editable goals, JSON export/import, full reset.
 
+## Coinsmith (companion app)
+
+`/budget/` serves **Coinsmith**, a standalone single-file budgeting app in the same local-first spirit: monthly plan built on the 50/30/20 rule, transaction tracking with bank-CSV import (PNC-style exports and most other banks), budget-vs-actual meters, and a plain-language guide. Zero dependencies, all data in localStorage, backup/restore via copy-paste JSON. Source: `public/budget/index.html`.
+
 ## Privacy
 
 All data lives in your browser's local storage on your device. Nothing is ever sent anywhere. Export regularly if you care about your logs — clearing site data erases them.

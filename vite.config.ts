@@ -30,6 +30,8 @@ export default defineConfig({
       workbox: {
         globPatterns: ['**/*.{js,css,html,svg,png,ico,webmanifest}'],
         navigateFallback: '/index.html',
+        // /budget/ is a standalone static page (Coinsmith), not an SPA route
+        navigateFallbackDenylist: [/^\/budget/],
         cleanupOutdatedCaches: true,
       },
     }),
